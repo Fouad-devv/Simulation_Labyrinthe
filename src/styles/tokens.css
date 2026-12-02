@@ -1,0 +1,85 @@
+/* ============================================================
+   MicroMouse Lab — Design tokens
+   ============================================================ */
+
+:root {
+  /* Background */
+  --color-bg: #070B14;
+  --color-panel: #0F1626;
+  --color-panel-alt: #141D31;
+  --color-border: #22304A;
+
+  /* Text */
+  --color-text: #E8EEF7;
+  --color-text-muted: #8A9BB5;
+
+  /* Brand colours */
+  --color-red: #E63946;
+  --color-cyan: #2EC4B6;
+  --color-amber: #FFB703;
+  --color-blue: #4EA8DE;
+  --color-violet: #B388FF;
+  --color-green: #52D273;
+
+  /* Semantic aliases */
+  --color-primary: var(--color-cyan);
+  --color-danger: var(--color-red);
+  --color-warning: var(--color-amber);
+  --color-info: var(--color-blue);
+  --color-success: var(--color-green);
+
+  /* Surfaces */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+
+  /* Transitions */
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  /* Sizing */
+  --panel-left-width: 320px;
+  --panel-right-width: 360px;
+  --topbar-height: 52px;
+  --bottombar-height: 72px;
+}
+
+/* ---- Light theme ---- */
+[data-theme="light"] {
+  --color-bg: #F0F4FA;
+  --color-panel: #FFFFFF;
+  --color-panel-alt: #F5F8FF;
+  --color-border: #D0DCF0;
+  --color-text: #0D1424;
+  --color-text-muted: #4A5B78;
+
+  --color-red: #D92B38;
+  --color-cyan: #1FA89C;
+  --color-amber: #E0A000;
+  --color-blue: #2B7EC0;
+  --color-violet: #7C52E0;
+  --color-green: #2EAA52;
+}
+
+/* ---- Utility classes ---- */
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: 0.02em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
